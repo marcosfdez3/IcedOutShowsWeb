@@ -1,0 +1,14 @@
+.contenedor{
+    height: 500px;
+   
+}
+.margen{
+    margin-bottom: 20px;
+}
+
+
+
+.centrar{
+    display: inline;
+    align-items: center;
+}
